@@ -8,9 +8,8 @@ Run docker instance of postgres using the command "docker run --name ${container
 
 
 # Instuctions on the migrations
-Standing on the BackendApp folder run
+Standing on the BackendApp folder run (before running migrations, if you introduce a new model, remember to import it in the __init__.py of the models folders so it can be detected by the commands)
 - flask db init (to initialize the migrations folder)
--- before running migration, if you introduce a new model, remember to import it in the __init__.py of the models folders so it can be detected by the commands
 - flask db migrate (to update the migrations) 
 - flask db upgrade (to apply the migrations)
 
